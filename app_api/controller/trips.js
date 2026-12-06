@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
-const Trip = require('../models/trip');
-const Model = mongoose.model('Trip');
+const Trip = require('../models/travlr');
+const Model = mongoose.model('trips');
 
 // Get: /trips - lists all trips
 // Regardless of outcome, response must include HTML status code

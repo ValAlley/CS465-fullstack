@@ -64,6 +64,9 @@ img {
 	margin: 0;
 	padding-left: 1px;
 	text-align: center;
+	display: flex;
+	align-items: center;
+	justify-content: center;
 }
 #navigation li:first-child {
 	background: none;
@@ -471,17 +474,22 @@ hr {
 	border-top: 1px solid #cdbeb2;
 	margin: 0 auto;
 	padding: 0 20px;
-	text-align: right;
+.navigation {
+	float: left;
+	list-style: none;
+	margin: 0;
+	padding: 0;
 }
 #footer ul.navigation {
 	float: left;
-	display: inline-block;
 	list-style: none;
 	margin: 0;
 	padding: 0;
 }
 #footer ul.navigation li {
 	float: left;
+	margin-right: 10px;
+}
 	margin-right: 10px;
 }
 #footer ul.navigation li a {
@@ -507,7 +515,6 @@ hr {
 /** Connect **/
 #connect {
 	float: right;
-	display: inline-block;
 	line-height: 26px;
 	margin: 12px 0 0;
 }

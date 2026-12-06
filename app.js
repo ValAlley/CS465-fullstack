@@ -5,8 +5,8 @@ var cookieParser = require('cookie-parser');
 var logger = require('morgan');
 
 // Dfine routers
-var indexRouter = require('.app_server/routes/index');
-var usersRouter = require('.app_server/routes/users');
+var indexRouter = require('./app_server/routes/index');
+var usersRouter = require('./app_server/routes/users');
 var travelrRouter = require('./app_server/routes/index');
 var apiRouter = require('./app_api/routes/index');
 

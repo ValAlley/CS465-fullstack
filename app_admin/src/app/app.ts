@@ -6,7 +6,6 @@ import { TripListingComponent } from './trip-listing/trip-listing';
   selector: 'app-root',
   standalone: true,
   imports: [CommonModule, TripListingComponent],
-  styleUrl: './app.css',
   templateUrl: './app.html',
 })
 export class App {

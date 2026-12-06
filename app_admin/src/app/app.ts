@@ -7,6 +7,7 @@ import { TripListingComponent } from './trip-listing/trip-listing';
   standalone: true,
   imports: [CommonModule, TripListingComponent],
   templateUrl: './app.html',
+  styleUrl: './app.css'
 })
 export class App {
   title = 'Travlr Getaways Admin!';

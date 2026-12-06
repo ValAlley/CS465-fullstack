@@ -46,8 +46,7 @@ export class TripListingComponent implements OnInit {
 
 
   ngOnInit(): void {
-    this.tripData.getTrips().subscribe((trips) => {
-      this.trips = trips;
-    });
+    console.log('ngOnInit');
+    this.getStuff();
   }
 }

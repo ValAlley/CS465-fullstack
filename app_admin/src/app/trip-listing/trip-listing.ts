@@ -17,7 +17,7 @@ import { Trip } from '../../models/trip';
 
 export class TripListingComponent implements OnInit {
   
-  trips: Trip[] = [];
+  trips!: Trip[];
   message: string = '';
 
   constructor(private tripData: TripData) {

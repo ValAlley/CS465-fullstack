@@ -7,7 +7,7 @@ var logger = require('morgan');
 // Dfine routers
 var indexRouter = require('./app_server/routes/index');
 var usersRouter = require('./app_server/routes/users');
-var travelrRouter = require('./app_server/routes/index');
+var travelRouter = require('./app_server/routes/index');
 var apiRouter = require('./app_api/routes/index');
 
 var handlebars = require('hbs');
@@ -32,16 +32,17 @@ app.use(cookieParser());
 app.use(express.static(path.join(__dirname, 'public')));
 
 // Enable CORS
-app.use('api', (req, res, next) => {
+app.use('/api', (req, res, next) => {
   res.header('Access-Control-Allow-Origin', 'http://localhost:4200');
-  res.header('Access-Control-Allow-Headers', 'Origin, X-Requested-With, Content-Type, Accept');
+  res.header('Access-Control-Allow-Headers', 'Origin, X-Requested-With, Content-Type, Accept, Authorization');
+  res.header('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE');
   next();
 });
 
 // wire-up routes to controllers
 app.use('/', indexRouter);
 app.use('/users', usersRouter);
-app.use('/travelr', travelrRouter);
+app.use('/travel', travelRouter);
 app.use('/api', apiRouter);
 
 // catch 404 and forward to error handler

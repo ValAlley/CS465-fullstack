@@ -6,14 +6,12 @@ import { CommonModule } from '@angular/common';
   standalone: true,
   imports: [CommonModule],
   templateUrl: './trip-card.html',
-  styleUrl: './trip-card.css',
+  styleUrl: './trip-card.css'
 })
 export class TripCard implements OnInit {
   @Input('trip') trip: any;
 
-  constructor() { }
+  constructor() {}
 
-  ngOnInit(): void {
-
-  }
-}
+  ngOnInit(): void {}
+}  

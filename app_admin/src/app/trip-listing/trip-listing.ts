@@ -1,9 +1,11 @@
 import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { TripCard } from '../trip-card/trip-card';
 
 import { TripData } from '../services/trip-data';
 import { Trip } from '../../models/trip';
+
+import { Router } from '@angular/router';
+import { TripCard } from '../trip-card/trip-card';
 
 
 @Component({
@@ -20,7 +22,7 @@ export class TripListingComponent implements OnInit {
   trips!: Trip[];
   message: string = '';
 
-  constructor(private tripData: TripData) {
+  constructor(private tripData: TripData, private router: Router) {
     console.log('trip-listing constructor');
   }
 
